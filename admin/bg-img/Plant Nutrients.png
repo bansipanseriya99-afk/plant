@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)file:///C:/Users/Panse/Desktop/Plant%20Nutrients.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Nutrients</title>
+    <!--bootstrap-->
+    <link href="./Plant Nutrients_files/bootstrap.css" rel="stylesheet">
+      <link rel="stylesheet" href="./Plant Nutrients_files/owl.carousel.min.css">
+      <link rel="stylesheet" href="./Plant Nutrients_files/owl.theme.default.min.css">
+      <link rel="stylesheet" href="./Plant Nutrients_files/all.min.css">
+      <link rel="stylesheet" href="./Plant Nutrients_files/bootstrap.min.css">
+      <link rel="stylesheet" href="./Plant Nutrients_files/styles.css">
+      
+      
+</head>
+<body>
+    <!--navbar stat-->
+<header>
+        <div class="logo">
+            <img src="./Plant Nutrients_files/logo1.jpg" alt="Plant Nutrients Logo">
+            
+        </div>		
+             <nav>
+            <ul>
+                <li><a href="http://localhost/project/plant/index.php">Home</a></li>
+                <li><a href="http://localhost/project/plant/categories.php">Categories</a></li>
+                <li><a href="http://localhost/project/plant/products.php">Products</a></li>
+                <li><a href="http://localhost/project/plant/service.php">Services</a></li>
+                <li><a href="http://localhost/project/plant/about.php">About  Us</a></li>
+                <li><a href="http://localhost/project/plant/contact.php">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="register">
+            <a href="http://localhost/project/plant/reg.php">register</a>           
+            <a href="http://localhost/project/plant/login.php">Login</a>
+            </div>
+    </header>
+    <!--navbar end-->
+    <!--home stat-->
+	    <main>
+        <section id="hero" class="fade-in-up">
+       
+            <h2>Welcome to Plant Nutrients</h2>
+            <p>Your one-stop source for all information on plant nutrients.</p>
+            <button class="click">Learn More</button>
+        </section>
+        </main>
+        <!--home end-->
+        <!--categories stat-->
+        <div class="h-text"><h2>Categories</h2></div>
+        <section class="products fade-in-up" action="add.php">
+            
+            <div class="product">
+                <img src="./Plant Nutrients_files/1.jpg" alt="Product 1">
+                <h2>Succulents</h2>
+                <p>Buy the largest collection of cactus and succulents plants online. Our cactus and succulent plants are a true delight for the cactus plants collectors</p>
+                <button onclick="window.location.href=&#39;add.php&#39;;">Add</button>
+
+            </div>
+            
+            <div class="product">
+                <img src="./Plant Nutrients_files/2.jpg" alt="Product 2">
+                <h2>Bonsai Plants</h2>
+                <p>Browse from a wide variety of bonsai plants which purify the air around you and creates a positive environment.                                          
+                </p>
+                <br>
+                <button onclick="window.location.href=&#39;add.php&#39;;">Add </button>
+                
+            </div>
+            <div class="product">
+                <img src="./Plant Nutrients_files/3.jpg" alt="Product 2">
+                <h2>Flowering Plants</h2>
+                <p>Buy flowering plants, largest online nursery for flowering plants including all flowering plants, lilies n bulbous plants, orchids, plumeria plants.
+                </p>
+                <p></p>
+                <button onclick="window.location.href=&#39;add.php&#39;;">Add </button>
+            </div>
+            <div class="product">
+                <img src="./Plant Nutrients_files/4.jpg" alt="Product 2">
+                <h2>Creepers</h2>
+                <p>Opt for climbing plants as they add color to dull fences, walls or trellises, we are offering online services for buying climbers and creeper plants.</p>
+                <p></p>
+                <button onclick="window.location.href=&#39;add.php&#39;;">Add </button>
+            </div>
+            
+               </section>   
+               <br>
+               <!--categories end-->
+               <!--services stat-->
+               <section class="products fade-in-up">
+               <div class="h-text"><h2>Services</h2></div></section>
+               <section class="products fade-in-up">
+               
+                   <div class="product">
+                       <img src="./Plant Nutrients_files/l.png" alt="Product 1">
+                       <h2>Plant Supplying Services</h2>
+                       <p>Our skilled and experienced team offers a wide range of plants and saplings to our reputed clients as per their requirements and at affordable rates.</p>
+                       
+                       
+                   </div>
+                   
+                   <div class="product">
+                    
+                       <img src="./Plant Nutrients_files/k.png" alt="Product 2">
+                       <h2>Nursery Services</h2>
+                       <p>Using the vast industrial knowledge, which we have amassed over the years, we constantly provide various nursery services to our clients as and when requested.
+                       </p>
+                       
+                       
+                   </div>
+                   <div class="product">
+                       <img src="./Plant Nutrients_files/j.png" alt="Product 2">
+                       <h2>Landscape Design</h2>
+                       <p>Looking for beautiful landscape ideas? Count on our plants, garden flowers to be healthy and thriving. We bring you stunning examples of garden design from properties around the world.
+                       </p>
+                       <p></p>
+                       
+                   </div>
+                   <div class="product">
+                       <img src="./Plant Nutrients_files/p.png" alt="Product 2">
+                       <h2>Garden Maintenance</h2>
+                       <p>Create the perfect background for your life to happen with the perfect selection of houseplants, home decor, home fragrance and gift items for everyone you know.
+                       </p>
+                       <p></p>
+                       
+                   </div>
+                   </section>
+                   <!--services end-->
+                   <!--featured plant stat-->
+                   <div class="h-text"><h2>Featured Plants</h2></div> 
+               <section class="price fade-in-up">
+               
+                <div class="price">
+                    
+                    <img src="./Plant Nutrients_files/bg15.jpg" alt="Price 1">
+                    <h2>Snake Plant</h2>                   
+                    <p>₹350.00</p>
+                    <button onclick="#">Add to Cart</button>
+                </div>
+                
+                <div class="price" a="" href="#">
+                    <img src="./Plant Nutrients_files/bg16.jpg" alt="Price 2">
+                    <h2>Ficus Bonsai Plant</h2>                   
+                    <p>₹999.00</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="price">
+                    <img src="./Plant Nutrients_files/bg17.jpg" alt="Price 2">
+                    <h2>Calathea Sanderiana Plant</h2>                   
+                    <p>₹700.00</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="price">
+                    <img src="./Plant Nutrients_files/bg18.jpg" alt="Price 2">
+                    <h2>Philodendron Pluto Golden Plant</h2>                  
+                    <p>₹2,249.00</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="price">
+                    <img src="./Plant Nutrients_files/bg19.jpg" alt="Price 2">
+                    <h2>Aloe Vera Plant-Medium</h2>                   
+                    <p>₹950.00</p>
+                    <button>Add to Cart</button>
+                </div>
+               
+                </section>
+                <!--featured plant end-->
+                <!--about stat-->
+                <section class="about-us fade-in-up">
+                
+                    <div class="about">
+                        <img src="./Plant Nutrients_files/about.png" alt="about" class="pic" action="#">
+                        <div class="text">
+                        <div class="text"><h2>About-us</h2></div>
+                        <h5>Plant Supplying Services</h5>
+                        <p>We, dummy company, situated at area, city, state, aim to promote environmental sustainability and make our country pollution-free and encourage our customers to purchase more plants to be one with nature. We aim at building an excellent reputation and growing our business by selling beautiful plants that you can decorate your home or veranda with. Greenery is the best form of decoration and we thus have plenty of scented and wonderful plants to choose from. </p>
+                        <div class="data">
+                            <a href="http://localhost/project/plant/index.php#" class="hire">Hire Me</a>
+                        </div>
+                    </div>
+                    </div>
+                    </section>
+                    <!--about end-->
+                    <!--gallery stat-->
+                    <section class="fade-in-up">
+                        <div class="text-1"></div><h2>Gallery</h2>
+                        <div class="gallery">
+                            <div class="gallery-item">
+                                <img src="./Plant Nutrients_files/18.jpg" alt="Image 1">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./Plant Nutrients_files/19.jpg" alt="Image 2">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./Plant Nutrients_files/20.jpg" alt="Image 3">
+                            </div>
+                          
+                        
+                            <div class="gallery-item">
+                                <img src="./Plant Nutrients_files/21.jpg" alt="Image 8">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./Plant Nutrients_files/22.jpg" alt="Image 5">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="./Plant Nutrients_files/23.jpg" alt="Image 6">
+                            </div>
+                        </div>
+                        </section>
+                        <!--gallery end-->
+                           <!--review stat-->
+                        <section class="fade-in-up">
+                            <div class="testimonials-container">
+                            <h1>Testimonials</h1>
+                            <div class="slider">
+                            <div class="slide">
+                                <img src="./Plant Nutrients_files/13.jpg" alt="Testimonial 1">
+                                <p>"Recently I have renovated my home. I wanted some plants to make it look more vibrant. One of my friends recommended them to me. They are literally the best in terms of customer service!."</p>
+                                <p>— Mr. Nick Jonas</p>
+                            </div>
+                            <div class="slide">
+                                <img src="./Plant Nutrients_files/14.jpg" alt="Testimonial 2">
+                                <p>"They offer a wide range of fresh planst and sapplings at affordable rates."</p>
+                                <p>— Jane Smith</p>
+                            </div>
+                            <div class="slide">
+                                <img src="./Plant Nutrients_files/15.jpg" alt="Testimonial 3">
+                                <p>"Their staff is professionally trained. They provide you with different and unique landscape design ideas."</p>
+                                <p>— Bob Johnson</p>
+                            </div>
+                            </div>
+                            <div class="dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            </div>
+                        </section>
+                        <!--review end-->
+     <!--contect stat-->
+     <div class="h-text">
+        <h2>Contect-Us</h2>
+    </div>
+                        
+    <section class="fade-in-up">
+        <div class="container">
+        
+        <div class="contact-info">
+        <div class="info-item">
+            <i class="icon-location"><img src="./Plant Nutrients_files/location.png"></i>
+            <h3>Our Office Address</h3>
+            <p>TGB,hariom nagar,
+            society,<br>adajan gam,atman park,
+            L.P.savani,<br>surat,Gujarat395009<br>+91 8154094622</p>
+        </div>
+        <div class="info-item">
+            <i class="icon-location"><img src="./Plant Nutrients_files/a.png"></i>
+            <h3>General Enquiries</h3>
+            <p>websupport@justdial.com</p>
+        </div>
+        <div class="info-item">
+            <i class="icon-location"><img src="./Plant Nutrients_files/b.png"></i>
+            <h3>Call Us</h3>
+            <p>+91-8154094622</p>
+        </div>
+            <div class="info-item">
+                <i class="icon-location"><img src="./Plant Nutrients_files/c.png"></i>
+                <h3>Our Timings</h3>
+                <p>Mon - Sun: 10:00 AM - 07:00 PM</p>
+        </div>
+    </div>   
+                        
+<!-- Contact Form Section -->
+    <div class="contact-form">
+        <form id="contactForm">
+                <input type="text" id="name" name="name" placeholder="Full Name" required="">
+                <input type="email" id="email" name="email" placeholder="Email ID" required="">
+                <input type="tel" id="phone" name="phone" placeholder="Mobile Number" required="">
+                <textarea id="message" name="message" placeholder="Message" required=""></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+                        </section>
+                        <!--contect end-->
+
+
+
+
+                         <!--footer stat-->
+                        <footer class="footer">
+                        <div class="contain">
+                            <div class="row">
+                                <div class="footer-col">
+                                    <h4>USEFUL LINKS</h4>
+                                    <ul>
+                                        <li><a href="http://localhost/project/plant/index.php#">privacy policy</a></li><a href="http://localhost/project/plant/index.php#">
+                                        </a><li><a href="http://localhost/project/plant/index.php#"></a><a href="http://localhost/project/plant/index.php#">categories</a></li>
+                                        <li><a href="http://localhost/project/plant/index.php#">services</a></li>
+                                        <li><a href="http://localhost/project/plant/index.php#">gallery</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-col">
+                                    
+                                    <ul>
+                                        <li><a href="http://localhost/project/plant/index.php#">home</a></li>
+                                        <li><a href="http://localhost/project/plant/index.php#">products</a></li>
+                                        <li><a href="http://localhost/project/plant/index.php#">about us</a></li>
+                                        <li><a href="http://localhost/project/plant/index.php#">order</a></li>
+                                        <li><a href="http://localhost/project/plant/index.php#">payment options</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-col">
+                                    <h4>CONTACT</h4>
+                                    <ul>
+                                        <li><a href="http://localhost/project/plant/index.php#">TGB,hariom nagar,<br>
+                                        society,adajan gam,atman park,<br>
+                                    L.P.savani,surat,Gujarat<br>395009<br>+91 8154094622</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="footer-col">
+                                    <h4>follow us</h4>
+                                    <div class="social-links">
+                                        <a href="http://localhost/project/plant/index.php#"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="http://localhost/project/plant/index.php#"><i class="fab fa-twitter"></i></a>
+                                        <a href="http://localhost/project/plant/index.php#"><i class="fab fa-instagram"></i></a>
+                                        <a href="http://localhost/project/plant/index.php#"><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                   </footer>
+                    <!--footer end-->
+    
+        
+
+    <!--script state-->
+   <script src="./Plant Nutrients_files/owl.carousel.min.js.download"></script>
+   <script src="./Plant Nutrients_files/fontawesome.min.js.download"></script>
+   <script src="./Plant Nutrients_files/jquery-2.2.4.min.js.download"></script>
+   
+   
+    
+    <script src="./Plant Nutrients_files/script.js.download"></script>
+ <!--script end-->    
+ 
+
+</body></html>
